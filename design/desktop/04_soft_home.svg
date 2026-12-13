@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 240 320">
+  <rect width="240" height="320" fill="#EDEBFB"/>
+
+  <!-- soft halo behind the mascot -->
+  <circle cx="120" cy="122" r="88" fill="#F3F1FE" stroke="#DFDCF5"/>
+
+  <!-- sparkles -->
+  <path d="M34 88 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z" fill="#C9C4F2"/>
+  <path d="M206 104 l1.6 5 5 1.6 -5 1.6 -1.6 5 -1.6 -5 -5 -1.6 5 -1.6 z" fill="#C9C4F2"/>
+  <path d="M40 172 l1.4 4.4 4.4 1.4 -4.4 1.4 -1.4 4.4 -1.4 -4.4 -4.4 -1.4 4.4 -1.4 z" fill="#D5D1F4"/>
+  <path d="M202 178 l1.4 4.4 4.4 1.4 -4.4 1.4 -1.4 4.4 -1.4 -4.4 -4.4 -1.4 4.4 -1.4 z" fill="#D5D1F4"/>
+
+  <!-- status row -->
+  <text x="16" y="21.5" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" letter-spacing="2.2" fill="#5F638C">LOKUMI</text>
+  <circle cx="203.5" cy="18.5" r="2.4" fill="#1F8F80"/>
+  <text x="224" y="21.5" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" text-anchor="end" fill="#5F638C">USB</text>
+
+  <!-- ears (behind head) -->
+  <path d="M64 112 L80 66 L106 98 Z" fill="#FDFCFF" stroke="#D9D5F0" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M176 112 L160 66 L134 98 Z" fill="#FDFCFF" stroke="#D9D5F0" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M73 103 L81 78 L95 96 Z" fill="#E9E5FA"/>
+  <path d="M167 103 L159 78 L145 96 Z" fill="#E9E5FA"/>
+
+  <!-- head -->
+  <defs>
+    <clipPath id="headClip">
+      <rect x="54" y="74" width="132" height="136" rx="58"/>
+    </clipPath>
+  </defs>
+  <rect x="54" y="74" width="132" height="136" rx="58" fill="#FDFCFF"/>
+
+  <!-- hair cap, clipped to the head -->
+  <g clip-path="url(#headClip)">
+    <ellipse cx="120" cy="72" rx="66" ry="30" fill="#E4E0F8"/>
+  </g>
+  <rect x="54" y="74" width="132" height="136" rx="58" fill="none" stroke="#D9D5F0" stroke-width="1.5"/>
+
+  <!-- eyes -->
+  <ellipse cx="94" cy="140" rx="10" ry="13" fill="#7E86E8"/>
+  <ellipse cx="146" cy="140" rx="10" ry="13" fill="#7E86E8"/>
+  <circle cx="90.5" cy="135.5" r="3" fill="#FFFFFF" opacity="0.95"/>
+  <circle cx="142.5" cy="135.5" r="3" fill="#FFFFFF" opacity="0.95"/>
+  <circle cx="98" cy="146" r="1.6" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="150" cy="146" r="1.6" fill="#FFFFFF" opacity="0.55"/>
+
+  <!-- blush and mouth -->
+  <circle cx="78" cy="162" r="7" fill="#FFC9DA" opacity="0.75"/>
+  <circle cx="162" cy="162" r="7" fill="#FFC9DA" opacity="0.75"/>
+  <ellipse cx="120" cy="154" rx="2" ry="1.5" fill="#D9A6BC"/>
+  <path d="M113 160 q3.5 4 7 0 q3.5 4 7 0" fill="none" stroke="#B98CA6" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- greeting bubble -->
+  <rect x="10" y="31" width="78" height="31" rx="13" fill="#FFFFFF" stroke="#D9D6F2"/>
+  <path d="M33 60 l-4 8 12 -6 z" fill="#FFFFFF" stroke="#D9D6F2" stroke-width="1"/>
+  <text x="49" y="51" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9.5" text-anchor="middle" fill="#4C4F7D">你好呀~</text>
+
+  <!-- status card -->
+  <rect x="16" y="206" width="208" height="54" rx="18" fill="#FBFAFF" stroke="#D9D6F2"/>
+  <circle cx="35" cy="226" r="4" fill="#6F78E8"/>
+  <text x="48" y="231" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11" fill="#3F4270">待机中</text>
+  <text x="48" y="247" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9.5" fill="#5F638C">我在这里哦~</text>
+  <path d="M204 226 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z" fill="#8E96FF"/>
+
+  <!-- paws resting on the card -->
+  <rect x="86" y="196" width="26" height="18" rx="9" fill="#FDFCFF" stroke="#D9D5F0" stroke-width="1.5"/>
+  <rect x="128" y="196" width="26" height="18" rx="9" fill="#FDFCFF" stroke="#D9D5F0" stroke-width="1.5"/>
+
+  <!-- dock -->
+  <rect x="11" y="268" width="49" height="46" rx="14" fill="#FBFAFF" stroke="#D9D6F2"/>
+  <rect x="67" y="268" width="49" height="46" rx="14" fill="#FBFAFF" stroke="#D9D6F2"/>
+  <rect x="123" y="268" width="49" height="46" rx="14" fill="#FBFAFF" stroke="#D9D6F2"/>
+  <rect x="179" y="268" width="49" height="46" rx="14" fill="#FBFAFF" stroke="#D9D6F2"/>
+
+  <!-- camera icon -->
+  <rect x="26.5" y="278" width="17" height="12.5" rx="3.5" fill="none" stroke="#6F78E8" stroke-width="1.8"/>
+  <path d="M32 278 l1.6 -2.6 h3.4 l1.6 2.6" fill="#6F78E8"/>
+  <circle cx="35" cy="284.2" r="3.1" fill="none" stroke="#6F78E8" stroke-width="1.6"/>
+
+  <!-- mic icon -->
+  <rect x="90" y="273.5" width="4" height="9" rx="2" fill="#6F78E8"/>
+  <path d="M87 281.5 v1.4 a5 5 0 0 0 10 0 v-1.4" fill="none" stroke="#6F78E8" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="91" y="288.5" width="2" height="3.2" fill="#6F78E8"/>
+  <rect x="88" y="291.4" width="8" height="1.6" rx="0.8" fill="#6F78E8"/>
+
+  <!-- gear icon -->
+  <g transform="translate(147 284)" fill="#6F78E8">
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(0)"/>
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(45)"/>
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(90)"/>
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(135)"/>
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(180)"/>
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(225)"/>
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(270)"/>
+    <rect x="-1.3" y="-9.8" width="2.6" height="3.6" rx="0.9" transform="rotate(315)"/>
+  </g>
+  <circle cx="147" cy="284" r="5.4" fill="none" stroke="#6F78E8" stroke-width="2.2"/>
+  <circle cx="147" cy="284" r="1.7" fill="#6F78E8"/>
+
+  <!-- info icon -->
+  <circle cx="203.5" cy="284" r="8" fill="none" stroke="#6F78E8" stroke-width="1.8"/>
+  <circle cx="203.5" cy="279.8" r="1.5" fill="#6F78E8"/>
+  <rect x="202.7" y="282.4" width="1.6" height="6" rx="0.8" fill="#6F78E8"/>
+
+  <!-- dock labels -->
+  <text x="35.5" y="305" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9" text-anchor="middle" fill="#4C4F7D">相机</text>
+  <text x="91.5" y="305" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9" text-anchor="middle" fill="#4C4F7D">麦克风</text>
+  <text x="147.5" y="305" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9" text-anchor="middle" fill="#4C4F7D">设置</text>
+  <text x="203.5" y="305" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9" text-anchor="middle" fill="#4C4F7D">关于</text>
+</svg>

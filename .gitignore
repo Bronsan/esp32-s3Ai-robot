@@ -1,0 +1,35 @@
+# Local secrets
+voice_secrets.h
+wifi_secrets.h
+server/.env
+*.pem
+*.key
+
+# Build artefacts (contain the compiled key)
+build/
+firmware/**/build/
+*.bin
+*.elf
+*.map
+
+# Logs and captures
+logs/
+*.log
+server/debug_audio/
+*.wav
+*.pcm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Downloaded model archives
+third_party/

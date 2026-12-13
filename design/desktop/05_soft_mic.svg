@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 240 320">
+  <rect width="240" height="320" fill="#EDEBFB"/>
+
+  <!-- top bar -->
+  <path d="M26 16.5 L19.5 22.5 L26 28.5" fill="none" stroke="#4C4F7D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="37" y="26" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="10" fill="#3F4270">麦克风</text>
+  <rect x="180" y="12" width="44" height="20" rx="10" fill="#E4F7F3" stroke="#BFE9E1"/>
+  <text x="202" y="26" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="8.5" text-anchor="middle" fill="#1B7568">听着呢</text>
+
+  <!-- main card -->
+  <rect x="16" y="48" width="208" height="214" rx="26" fill="#FBFAFF" stroke="#D9D6F2"/>
+
+  <text x="32" y="72" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9" letter-spacing="1" fill="#5F638C">当前电平</text>
+
+  <!-- sample value; real device shows measured dBFS -->
+  <text x="120" y="136" font-family="Segoe UI, system-ui, sans-serif" font-size="54" font-weight="700" letter-spacing="-1" text-anchor="middle" fill="#5E66C9">&#8722;42</text>
+  <text x="120" y="156" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" letter-spacing="2.2" text-anchor="middle" fill="#5F638C">DBFS</text>
+
+  <!-- level bar: fill 53 px ~= -42 dBFS, peak marker at x117 ~= -31 dBFS -->
+  <rect x="32" y="174" width="176" height="18" rx="9" fill="#E6E3F7"/>
+  <rect x="33.5" y="175.5" width="53" height="15" rx="7.5" fill="#6F78E8"/>
+  <rect x="115.5" y="171" width="2.5" height="24" rx="1.25" fill="#4C4F7D"/>
+
+  <text x="32" y="206" font-family="Segoe UI, system-ui, sans-serif" font-size="7.5" fill="#5F638C">&#8722;60</text>
+  <text x="120" y="206" font-family="Segoe UI, system-ui, sans-serif" font-size="7.5" text-anchor="middle" fill="#5F638C">&#8722;30</text>
+  <text x="208" y="206" font-family="Segoe UI, system-ui, sans-serif" font-size="7.5" text-anchor="end" fill="#5F638C">0</text>
+
+  <!-- stats (sample values) -->
+  <line x1="85.3" y1="216" x2="85.3" y2="248" stroke="#E7E4F6"/>
+  <line x1="154.7" y1="216" x2="154.7" y2="248" stroke="#E7E4F6"/>
+
+  <text x="51" y="222" font-family="Segoe UI, system-ui, sans-serif" font-size="7.5" letter-spacing="1" text-anchor="middle" fill="#5F638C">AC</text>
+  <text x="51" y="242" font-family="Segoe UI, system-ui, sans-serif" font-size="15" text-anchor="middle" fill="#3F4270">3383</text>
+
+  <text x="120" y="222" font-family="Segoe UI, system-ui, sans-serif" font-size="7.5" letter-spacing="1" text-anchor="middle" fill="#5F638C">PEAK</text>
+  <text x="120" y="242" font-family="Segoe UI, system-ui, sans-serif" font-size="15" text-anchor="middle" fill="#3F4270">&#8722;31</text>
+
+  <text x="189" y="222" font-family="Segoe UI, system-ui, sans-serif" font-size="7.5" letter-spacing="1" text-anchor="middle" fill="#5F638C">DC</text>
+  <text x="189" y="242" font-family="Segoe UI, system-ui, sans-serif" font-size="15" text-anchor="middle" fill="#3F4270">310</text>
+
+  <!-- footer -->
+  <text x="120" y="282" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="9" text-anchor="middle" fill="#5F638C">麦克风工作中 · 板载 RGB 会亮</text>
+  <text x="120" y="303" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="8.5" letter-spacing="0.5" text-anchor="middle" fill="#5F638C">从左缘滑动返回</text>
+</svg>

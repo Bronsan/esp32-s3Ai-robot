@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 240 320">
+  <rect width="240" height="320" fill="#060608"/>
+
+  <!-- top bar -->
+  <path d="M25.5 16.5 L19.5 22.5 L25.5 28.5" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="26" font-family="Segoe UI, system-ui, sans-serif" font-size="9" letter-spacing="2.4" fill="#8B909A">MIC</text>
+  <rect x="184" y="12" width="40" height="20" rx="10" fill="#0F1F1C" stroke="#1E3A34"/>
+  <text x="204" y="26" font-family="Segoe UI, system-ui, sans-serif" font-size="8" letter-spacing="1" text-anchor="middle" fill="#77D6C4">LIVE</text>
+
+  <!-- main number (sample value; real device shows measured dBFS) -->
+  <text x="120" y="136" font-family="Segoe UI, system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="-1" text-anchor="middle" fill="#FFB45F">&#8722;42</text>
+  <text x="120" y="156" font-family="Segoe UI, system-ui, sans-serif" font-size="9" letter-spacing="2.4" text-anchor="middle" fill="#8B909A">DBFS</text>
+
+  <!-- level bar -->
+  <rect x="20" y="176" width="200" height="22" rx="11" fill="#17181E" stroke="#232630"/>
+  <rect x="21.5" y="177.5" width="117" height="19" rx="9.5" fill="#77D6C4"/>
+  <rect x="137.5" y="172.5" width="2.5" height="29" rx="1.25" fill="#F3EFE6"/>
+
+  <!-- scale -->
+  <text x="20" y="212" font-family="Segoe UI, system-ui, sans-serif" font-size="8" fill="#6F747E">&#8722;60</text>
+  <text x="153" y="212" font-family="Segoe UI, system-ui, sans-serif" font-size="8" text-anchor="middle" fill="#6F747E">&#8722;20</text>
+  <text x="220" y="212" font-family="Segoe UI, system-ui, sans-serif" font-size="8" text-anchor="end" fill="#6F747E">0</text>
+
+  <!-- stats card (sample values) -->
+  <rect x="16" y="228" width="208" height="64" rx="20" fill="#121317" stroke="#232630"/>
+  <line x1="85.3" y1="240" x2="85.3" y2="280" stroke="#1F222B"/>
+  <line x1="154.7" y1="240" x2="154.7" y2="280" stroke="#1F222B"/>
+
+  <text x="51" y="250" font-family="Segoe UI, system-ui, sans-serif" font-size="8" letter-spacing="1" text-anchor="middle" fill="#8B909A">AC</text>
+  <text x="51" y="274" font-family="Segoe UI, system-ui, sans-serif" font-size="17" text-anchor="middle" fill="#F3EFE6">3383</text>
+
+  <text x="120" y="250" font-family="Segoe UI, system-ui, sans-serif" font-size="8" letter-spacing="1" text-anchor="middle" fill="#8B909A">PEAK</text>
+  <text x="120" y="274" font-family="Segoe UI, system-ui, sans-serif" font-size="17" text-anchor="middle" fill="#F3EFE6">&#8722;31</text>
+
+  <text x="189" y="250" font-family="Segoe UI, system-ui, sans-serif" font-size="8" letter-spacing="1" text-anchor="middle" fill="#8B909A">DC</text>
+  <text x="189" y="274" font-family="Segoe UI, system-ui, sans-serif" font-size="17" text-anchor="middle" fill="#F3EFE6">310</text>
+
+  <!-- footer -->
+  <text x="120" y="306" font-family="Segoe UI, system-ui, sans-serif" font-size="8" letter-spacing="1.2" text-anchor="middle" fill="#6F747E">SWIPE FROM LEFT EDGE TO CLOSE</text>
+</svg>
