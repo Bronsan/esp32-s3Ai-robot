@@ -1671,6 +1671,13 @@ static void wifiDoScan() {
 
   WiFi.scanDelete();
   const int found = WiFi.scanNetworks(false, false);
+  for (int i = 0; i < found; i++) {
+    const String apSsid = WiFi.SSID(i);
+    Serial.printf("SCAN_AP i=%d len=%u h=%08x ch=%d rssi=%d auth=%d\n", i,
+                  (unsigned)apSsid.length(), (unsigned)wifiSsidHash(apSsid.c_str()),
+                  (int)WiFi.channel(i), (int)WiFi.RSSI(i),
+                  (int)WiFi.encryptionType(i));
+  }
   WifiNet list[WIFI_MAX_NETS];
   int count = 0;
   if (found > 0) {
@@ -1733,7 +1740,8 @@ static bool wifiDoConnect(const char *ssid, const char *pass,
   WiFi.disconnect(false, false);
   vTaskDelay(pdMS_TO_TICKS(50));
   WiFi.begin(ssid, pass);
-  Serial.println("WIFI_CONNECT begin=1");
+  Serial.printf("WIFI_CONNECT begin=1 target_h=%08x len=%u\n",
+                (unsigned)wifiSsidHash(ssid), (unsigned)strlen(ssid));
 
   const uint32_t t0 = millis();
   while (millis() - t0 < timeoutMs) {
@@ -1823,7 +1831,32 @@ static void wifiHealth() {
   }
 }
 
+// --- Wi-Fi association diagnostics: numeric codes only, never SSID text. ---
+static uint32_t wifiSsidHash(const char *s) {
+  uint32_t h = 2166136261u;
+  while (s && *s) {
+    h ^= (uint8_t)*s++;
+    h *= 16777619u;
+  }
+  return h;
+}
+static volatile int g_wifiDiagDisc = 0;
+static volatile int g_wifiDiagDiscN = 0;
+static void wifiDiagOnEvent(arduino_event_id_t id, arduino_event_info_t info) {
+  if (id == ARDUINO_EVENT_WIFI_STA_DISCONNECTED) {
+    g_wifiDiagDisc = (int)info.wifi_sta_disconnected.reason;
+    g_wifiDiagDiscN = g_wifiDiagDiscN + 1;
+    Serial.printf("WIFI_DISC reason=%d n=%d rssi=%d\n", g_wifiDiagDisc,
+                  (int)g_wifiDiagDiscN, (int)info.wifi_sta_disconnected.rssi);
+  } else if (id == ARDUINO_EVENT_WIFI_STA_CONNECTED) {
+    Serial.printf("WIFI_ASSOC ch=%u auth=%d\n",
+                  (unsigned)info.wifi_sta_connected.channel,
+                  (int)info.wifi_sta_connected.authmode);
+  }
+}
+
 static void wifiTask(void *) {
+  WiFi.onEvent(wifiDiagOnEvent);
   WiFi.mode(WIFI_STA);
   WiFi.setSleep(settings.wifiSleep);
   WiFi.setAutoReconnect(true);
@@ -2817,7 +2850,7 @@ static void passTap(int x, int y) {
       return;
     }
     if (code == KB_OK) {
-      Serial.println("WIFI_PASS submit=1");
+      Serial.println("WIFI_UI connect=1");
       wifiRequest(WCMD_CONNECT, gPassSsid, gPassInput);
       memset(gPassInput, 0, sizeof gPassInput);
       goTo(PAGE_WIFI, "connect");

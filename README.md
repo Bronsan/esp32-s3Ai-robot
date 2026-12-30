@@ -136,13 +136,13 @@ media/                   教学视频与封面
 
 | 命令 | 作用 |
 |---|---|
-| `help` | 列出命令 |
-| `net` | Wi-Fi / SNTP / HTTPS 自检 |
-| `say <文本>` | 跳过 ASR/LLM，直接 TTS 播放 |
-| `look` | 抓一帧并请求视觉模型 |
-| `prov` | 隐藏输入 SSID/密码并保存 |
-| `diag` | 芯片/内存/网络诊断 |
-| `reboot` | 重启 |
+| `prov` | 隐藏输入 SSID/密码并保存（配网脚本：`tools/provision_wifi.ps1`、`tools/provision_stdin.ps1`） |
+| `look` | 抓一帧 VGA JPEG 并请求视觉模型 |
+| `models` | 用当前 Key 请求 `/v1/models`，确认 Key 与可用模型 |
+| `say` / `say2` | 跳过 ASR/LLM，直接 TTS 播放固定短句 / 长文（`say2` 走单请求流式） |
+| `ttsrate` | 同一句的 16 kHz / 8 kHz 采样率对比 |
+
+`help` / `net` / `diag` / `reboot` 是 `stage8b_direct_probe` 探针的命令，不在主固件里。
 
 完整列表和日志字段见 [docs/02-固件开发教程.md](docs/02-固件开发教程.md)。
 

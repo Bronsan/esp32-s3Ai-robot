@@ -51,7 +51,7 @@ media/                       教学视频/封面
 | 流式 TTS | `TtsRing`, `ttsStreamReply`, `ttsRingPumpChunked`, `TtsStreamStats` |
 | 播放器 | `PcmStreamPlayer`, `finish`, `playBlock` |
 | 唤醒 | `wakeTask`, `wakeAfe`, `WAKENET_DETECTED`, `wn9_` |
-| Wi-Fi | `wifiWorkerTask`, `wifiProfileTouch`, `WIFI_CONNECT` |
+| Wi-Fi | `wifiWorkerTask`, `wifiProfileTouch`, `WIFI_CONNECT`, `wifiDiagOnEvent`, `WIFI_DISC`, `SCAN_AP` |
 | 相机 | `visionIntent`, `visionRequest`, `look` |
 | 设置 | `Settings`, `SETTINGS_LOAD`, `prefs` |
 | 时钟/天气 | `drawClock15`, `WEATHER_URL`, `TIME tz=CST-8` |
@@ -232,7 +232,7 @@ VOICE_IDLE -> VOICE_ASR -> VOICE_LLM -> VOICE_TTS -> VOICE_PLAY -> VOICE_DONE
 | `LoadProhibited` after `TTS stream chars=` | chunk 拷贝越界/指针损坏 | `take` 条件、`TlsBodyReader` 生命周期、voice 栈 |
 | `IDLE0` WDT | 长循环/忙等 | `writeToStream` 替换、加 `vTaskDelay(1)` |
 | `TTSPLAY ok=0` | 没写 I2S/静音/失败 | 音量、mute、DMA、`spkI2S` |
-| `WIFI_CONNECT ok=0` | 密码错误/信号弱 | `prov`、RSSI、路由器 |
+| `WIFI_CONNECT ok=0` | 先看上一行 `WIFI_DISC reason=`：`201` 是 SSID 找不到（核对大小写），`202`/`15`/`204` 多为密码错，`210`/`211` 是安全模式阈值 | `WIFI_DISC`、`SCAN_AP … h=`、`WIFI_CONNECT target_h=`、`prov`、RSSI |
 | `ASR code=401` | Key 错/缺 | `voice_secrets.h` 是否存在；不要打印 Key |
 | `LLM code=403` | 模型无权限/额度 | 控制台/模型名 |
 | `CAMERA_INIT_FAIL` | FPC/方向/供电 | 断电重插、`SENSOR_PID` |
